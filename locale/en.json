@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gateway concurrency retry",
+    "description": "When a conversation hits gateway_concurrency_limit, retry the current step after 30 seconds. The 10 attempts include the first limited request. Empty responses, provider timeouts and further request errors use the same budget. Stop cancels the wait. Extra requests may be billed."
+  }
+}

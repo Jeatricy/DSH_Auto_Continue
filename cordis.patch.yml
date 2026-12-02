@@ -1,0 +1,4 @@
+- insert:
+    - id: local-gateway-concurrency-retry
+      name: '@local/dsh-gateway-concurrency-retry'
+      config: {}

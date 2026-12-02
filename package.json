@@ -1,0 +1,17 @@
+{
+  "name": "@local/dsh-gateway-concurrency-retry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Retry the current DSH conversation step after a gateway concurrency limit.",
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0" },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "cordis.patch.yml", "icon.svg", "locale/*.json", "README.md"],
+  "scripts": { "test": "node --test test/retry.test.js" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
